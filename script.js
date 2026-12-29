@@ -1,82 +1,88 @@
+/* =========================================================
+   Pratik Thorat — Portfolio Script
+   ========================================================= */
 document.addEventListener('DOMContentLoaded', () => {
-    document.getElementById('current-year').textContent = new Date().getFullYear();
+    // Current year
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+    // ---------- Navbar scroll state ----------
     const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) navbar.classList.add('scrolled');
-        else navbar.classList.remove('scrolled');
-        revealOnScroll();
+    const toTop = document.getElementById('to-top');
+    const onScroll = () => {
+        const y = window.scrollY;
+        navbar.classList.toggle('scrolled', y > 40);
+        if (toTop) toTop.classList.toggle('show', y > 500);
         updateActiveNav();
-    });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
 
+    // ---------- Mobile menu ----------
     const navToggle = document.getElementById('nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
+    const navLinks = document.getElementById('nav-links');
+    const closeMenu = () => {
+        navLinks.classList.remove('open');
+        navToggle.classList.remove('open');
+    };
     navToggle.addEventListener('click', () => {
-        const active = navLinks.classList.toggle('active');
-        const spans = navToggle.querySelectorAll('span');
-        if (active) {
-            spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
-            spans[1].style.opacity = '0';
-            spans[2].style.transform = 'rotate(-45deg) translate(6px, -6px)';
-        } else {
-            spans[0].style.transform = 'none';
-            spans[1].style.opacity = '1';
-            spans[2].style.transform = 'none';
-        }
+        const open = navLinks.classList.toggle('open');
+        navToggle.classList.toggle('open', open);
     });
-    document.querySelectorAll('.nav-links a').forEach(link => {
-        link.addEventListener('click', () => {
-            navLinks.classList.remove('active');
-            const spans = navToggle.querySelectorAll('span');
-            spans[0].style.transform = 'none'; spans[1].style.opacity = '1'; spans[2].style.transform = 'none';
-        });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    document.addEventListener('click', (e) => {
+        if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) closeMenu();
     });
 
+    // ---------- Active nav link ----------
     const sections = document.querySelectorAll('section[id]');
-    const navItems = document.querySelectorAll('.nav-links a');
+    const links = document.querySelectorAll('.nav-links a');
     function updateActiveNav() {
+        const pos = window.scrollY + 130;
         let current = '';
-        const scrollPos = window.scrollY + 100;
-        sections.forEach(section => {
-            if (scrollPos >= section.offsetTop && scrollPos < section.offsetTop + section.offsetHeight) current = section.id;
+        sections.forEach(sec => {
+            if (pos >= sec.offsetTop && pos < sec.offsetTop + sec.offsetHeight) current = sec.id;
         });
-        navItems.forEach(item => {
-            item.classList.remove('active');
-            if (item.getAttribute('href') === `#${current}`) item.classList.add('active');
-        });
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+    }
+    updateActiveNav();
+
+    // ---------- Reveal on scroll ----------
+    const revealTargets = document.querySelectorAll(
+        '.section-head, .about-main, .about-card, .skill-card, .timeline-item, .project-card, .edu-card, .cert-card, .resume-box, .contact-card, .contact-form, .socials'
+    );
+    revealTargets.forEach(el => el.classList.add('reveal'));
+    if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+        revealTargets.forEach(el => io.observe(el));
+    } else {
+        revealTargets.forEach(el => el.classList.add('visible'));
     }
 
-    function revealOnScroll() {
-        document.querySelectorAll('.fade-in').forEach(el => {
-            if (el.getBoundingClientRect().top < window.innerHeight - 100) el.classList.add('visible');
-        });
-    }
-    ['.skill-category','.timeline-item','.project-card','.education-card','.cert-card','.contact-item','.social-link'].forEach(sel => {
-        document.querySelectorAll(sel).forEach(el => el.classList.add('fade-in'));
-    });
-    revealOnScroll();
+    // ---------- Back to top ----------
+    if (toTop) toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-    const contactForm = document.getElementById('contact-form');
-    contactForm.addEventListener('submit', (e) => {
+    // ---------- Contact form (opens email app with prefilled message) ----------
+    const form = document.getElementById('contact-form');
+    const note = document.getElementById('form-note');
+    form.addEventListener('submit', (e) => {
         e.preventDefault();
-        const btn = contactForm.querySelector('.btn-submit');
-        const original = btn.textContent;
-        btn.textContent = 'Sending...'; btn.disabled = true; btn.style.opacity = '0.7';
-        setTimeout(() => {
-            btn.textContent = 'Message Sent!'; btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
-            setTimeout(() => { btn.textContent = original; btn.style.background = ''; btn.disabled = false; btn.style.opacity = '1'; contactForm.reset(); }, 2000);
-        }, 1500);
-    });
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const id = this.getAttribute('href');
-            if (id === '#') return;
-            const target = document.querySelector(id);
-            if (target) {
-                e.preventDefault();
-                window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - 80, behavior: 'smooth' });
-            }
-        });
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const subject = form.subject.value.trim();
+        const message = form.message.value.trim();
+        const body = `Hi Pratik,\n\n${message}\n\n— ${name}\n${email}`;
+        const mailto = `mailto:pratikthorat4141@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailto;
+        if (note) {
+            note.textContent = '✓ Opening your email app… If nothing happens, email pratikthorat4141@gmail.com directly.';
+            note.classList.add('success');
+        }
     });
 });
