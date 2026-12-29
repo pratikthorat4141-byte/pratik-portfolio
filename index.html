@@ -3,216 +3,477 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pratik Thorat | BE Graduate & Aspiring AI/ML Developer</title>
-    <meta name="description" content="2026 BE graduate in AI/ML specializing in Machine Learning, Deep Learning, Generative AI, and Full-Stack Development.">
+    <title>Pratik Thorat | AI/ML Graduate & Portfolio</title>
+    <meta name="description" content="Portfolio of Pratik Thorat — 2026 BE graduate in Artificial Intelligence & Machine Learning with internships in ML, Data Science and Generative AI.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar" id="navbar">
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">PT<span>Portfolio</span></a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="nav-toggle" id="nav-toggle">
-                <span></span><span></span><span></span>
+            <a href="#home" class="logo">
+                <span class="logo-mark">PT</span>
+                <span class="logo-text">Pratik Thorat</span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#resume">Resume</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-right">
+                <a href="Pratik_Thorat_CV.pdf" class="btn btn-primary btn-sm nav-cv" download="Pratik_Thorat_CV.pdf">Download CV</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
+    <!-- ===== HERO ===== -->
     <section id="home" class="hero">
-        <div class="hero-container">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
             <div class="hero-content">
-                <div class="badge">Fresher • BE Graduate 2026</div>
-                <h1 class="hero-title">Pratik Thorat</h1>
-                <p class="hero-subtitle">Building intelligent, data-driven solutions through Machine Learning, Deep Learning, and Generative AI.</p>
-                <div class="hero-cta">
+                <div class="eyebrow"><span class="dot"></span> Open to Opportunities · 2026 Batch</div>
+                <h1 class="hero-title">Pratik <span class="grad">Thorat</span></h1>
+                <p class="hero-role">BE Graduate — Artificial Intelligence &amp; Machine Learning</p>
+                <p class="hero-desc">
+                    Fresher with hands-on experience in Machine Learning, Deep Learning, Data Science and
+                    Generative AI through 3 industry internships and 4+ academic projects. I build data-driven,
+                    intelligent applications with Python, TensorFlow, PyTorch and modern web technologies.
+                </p>
+                <div class="hero-actions">
                     <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    <a href="Pratik_Thorat_CV.pdf" class="btn btn-outline" download="Pratik_Thorat_CV.pdf">Download CV</a>
+                    <a href="#contact" class="btn btn-ghost">Contact Me →</a>
                 </div>
                 <div class="hero-stats">
-                    <div class="stat"><div class="stat-value">3+</div><div class="stat-label">Internships</div></div>
-                    <div class="stat"><div class="stat-value">4+</div><div class="stat-label">Projects</div></div>
-                    <div class="stat"><div class="stat-value">94%</div><div class="stat-label">Model Accuracy</div></div>
+                    <div class="stat"><span class="stat-value">3+</span><span class="stat-label">Internships</span></div>
+                    <div class="stat"><span class="stat-value">4+</span><span class="stat-label">Projects</span></div>
+                    <div class="stat"><span class="stat-value">94%</span><span class="stat-label">Best Model Accuracy</span></div>
+                    <div class="stat"><span class="stat-value">2026</span><span class="stat-label">BE Graduate</span></div>
                 </div>
             </div>
+
             <div class="hero-visual">
-                <div class="profile-card">
-                    <img src="profile.jpeg" alt="Pratik Thorat" class="profile-img" onerror="this.style.display='none'; document.getElementById('profile-fallback').style.display='flex';">
-                    <div id="profile-fallback" class="profile-fallback" style="display:none;">PT</div>
-                    <div class="profile-glow"></div>
-                </div>
-                <div class="floating-card card-1">
-                    <div class="card-icon">🤖</div><h3>AI/ML</h3><p>Machine Learning & Deep Learning</p>
-                </div>
-                <div class="floating-card card-2">
-                    <div class="card-icon">🧠</div><h3>Gen AI</h3><p>LLMs • RAG • LangChain</p>
-                </div>
-                <div class="floating-card card-3">
-                    <div class="card-icon">⚡</div><h3>Full Stack</h3><p>MERN • FastAPI • Flutter</p>
+                <div class="photo-wrap">
+                    <div class="photo-ring"></div>
+                    <div class="photo-frame">
+                        <img src="profile.jpeg" alt="Pratik Thorat" class="profile-img"
+                             onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='flex';">
+                        <div id="photo-fallback" class="photo-fallback">PT</div>
+                    </div>
+                    <div class="float-chip chip-a"><span class="chip-ico">🎯</span><div><strong>94%</strong><small>CNN Accuracy</small></div></div>
+                    <div class="float-chip chip-b"><span class="chip-ico">💼</span><div><strong>3 Internships</strong><small>AI/ML · Data Science</small></div></div>
+                    <div class="float-chip chip-c"><span class="chip-ico">🐍</span><div><strong>Python</strong><small>TensorFlow · PyTorch</small></div></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="about" class="about">
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About <span>Me</span></h2>
-                <div class="section-divider"></div>
+            <div class="section-head">
+                <span class="eyebrow-line">01 — About</span>
+                <h2 class="section-title">About <span class="grad">Me</span></h2>
+                <p class="section-sub">A quick introduction to who I am and what I bring to the table.</p>
             </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I'm a <strong>2026 BE graduate</strong> in <strong>Artificial Intelligence and Machine Learning</strong> from Samarth College of Engineering and Management, Pune. I specialize in building intelligent, data-driven solutions through Machine Learning, Deep Learning, Data Science, and Generative AI.</p>
-                    <p>My journey blends academic rigor with hands-on industry experience across three internships — from developing CNN-based brain tumor prediction models (94% accuracy) at Wisdom Sprout, to data science workflows at Infotact Solutions, and delivering four ML projects at CodSoft. I'm proficient in Python, SQL, TensorFlow, PyTorch, React.js, Node.js, and Flutter.</p>
-                    <p>I'm passionate about solving real-world challenges with technology and constantly exploring the intersection of AI, software engineering, and user-centric design.</p>
-                    <div class="about-highlights">
-                        <div class="highlight"><span class="highlight-number">3</span><span class="highlight-text">Industry Internships</span></div>
-                        <div class="highlight"><span class="highlight-number">4+</span><span class="highlight-text">Academic Projects</span></div>
-                        <div class="highlight"><span class="highlight-number">2026</span><span class="highlight-text">BE Graduate</span></div>
+            <div class="about-grid">
+                <div class="about-main">
+                    <p>I'm a <strong>2026 BE graduate</strong> in <strong>Artificial Intelligence and Machine Learning</strong> from Samarth College of Engineering and Management, Belhe, Pune. I enjoy turning data and ideas into practical, intelligent solutions.</p>
+                    <p>My experience comes from three internships — building a CNN-based brain tumor prediction model with <strong>94% accuracy</strong> at Wisdom Sprout, applying data preprocessing and exploratory data analysis at Infotact Solutions, and delivering multiple machine learning projects as an AI Intern at CodSoft.</p>
+                    <p>Alongside core AI/ML, I work with full-stack and mobile technologies including React.js, Node.js, FastAPI and Flutter — which helps me take models from notebooks to usable products.</p>
+                    <div class="about-actions">
+                        <a href="#contact" class="btn btn-primary btn-sm">Let's Connect</a>
+                        <a href="Pratik_Thorat_CV.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener">View CV</a>
                     </div>
                 </div>
+                <aside class="about-card">
+                    <h3>Quick Info</h3>
+                    <ul class="info-list">
+                        <li><span>Full Name</span><strong>Pratik Thorat</strong></li>
+                        <li><span>Location</span><strong>Pune, Maharashtra, India</strong></li>
+                        <li><span>Email</span><a href="mailto:pratikthorat4141@gmail.com">pratikthorat4141@gmail.com</a></li>
+                        <li><span>Phone</span><a href="tel:+918010155400">+91 80101 55400</a></li>
+                        <li><span>Languages</span><strong>English, Hindi, Marathi</strong></li>
+                        <li><span>Status</span><strong class="status-open">Available for opportunities</strong></li>
+                    </ul>
+                </aside>
             </div>
         </div>
     </section>
 
-    <section id="skills" class="skills">
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section skills">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Technical <span>Skills</span></h2>
-                <div class="section-divider"></div>
+            <div class="section-head">
+                <span class="eyebrow-line">02 — Skills</span>
+                <h2 class="section-title">Technical <span class="grad">Skills</span></h2>
+                <p class="section-sub">Technologies and tools I use to build intelligent applications.</p>
             </div>
             <div class="skills-grid">
-                <div class="skill-category"><div class="category-header"><span class="category-icon">💻</span><h3>Programming</h3></div><ul class="skill-list"><li>Python</li><li>C</li><li>C++</li><li>JavaScript</li><li>Dart</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">🤖</span><h3>AI / ML</h3></div><ul class="skill-list"><li>Machine Learning</li><li>Deep Learning</li><li>CNN</li><li>Computer Vision</li><li>NLP</li><li>Predictive Modeling</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">✨</span><h3>Generative AI</h3></div><ul class="skill-list"><li>LLMs</li><li>RAG</li><li>Prompt Engineering</li><li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>Hugging Face</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">📊</span><h3>Data Science</h3></div><ul class="skill-list"><li>EDA</li><li>Data Analysis</li><li>Data Cleaning</li><li>Preprocessing</li><li>Feature Engineering</li><li>Statistical Analysis</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">🛠️</span><h3>Frameworks</h3></div><ul class="skill-list"><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>Keras</li><li>NumPy</li><li>Pandas</li><li>OpenCV</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">🗄️</span><h3>Databases</h3></div><ul class="skill-list"><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>SQLite</li><li>MongoDB</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">🌐</span><h3>Web Development</h3></div><ul class="skill-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MERN / MEAN</li><li>REST APIs</li></ul></div>
-                <div class="skill-category"><div class="category-header"><span class="category-icon">🛠️</span><h3>Tools</h3></div><ul class="skill-list"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Power BI</li><li>Tableau</li><li>Flutter</li></ul></div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">💻</span><h3>Programming</h3></div>
+                    <div class="chips"><span>Python</span><span>JavaScript</span><span>C++</span><span>C</span><span>Dart</span><span>SQL</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">🤖</span><h3>AI / Machine Learning</h3></div>
+                    <div class="chips"><span>Machine Learning</span><span>Deep Learning</span><span>CNN</span><span>Computer Vision</span><span>NLP</span><span>Predictive Modeling</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">✨</span><h3>Generative AI</h3></div>
+                    <div class="chips"><span>LLMs</span><span>RAG</span><span>Prompt Engineering</span><span>LangChain</span><span>LangGraph</span><span>CrewAI</span><span>Hugging Face</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">📊</span><h3>Data Science</h3></div>
+                    <div class="chips"><span>EDA</span><span>Data Cleaning</span><span>Preprocessing</span><span>Feature Engineering</span><span>Statistical Analysis</span><span>Data Visualization</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">🧰</span><h3>Libraries &amp; Frameworks</h3></div>
+                    <div class="chips"><span>TensorFlow</span><span>PyTorch</span><span>Scikit-learn</span><span>Keras</span><span>NumPy</span><span>Pandas</span><span>OpenCV</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">🗄️</span><h3>Databases</h3></div>
+                    <div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>MongoDB</span><span>SQL</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">🌐</span><h3>Web &amp; App Development</h3></div>
+                    <div class="chips"><span>HTML</span><span>CSS</span><span>React.js</span><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span><span>Flutter</span><span>MERN</span></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-head"><span class="skill-ico">🛠️</span><h3>Tools &amp; Concepts</h3></div>
+                    <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Power BI</span><span>Tableau</span><span>DSA</span><span>OOP</span><span>Problem Solving</span></div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="experience" class="experience">
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section experience">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Experience <span>& Internships</span></h2>
-                <div class="section-divider"></div>
+            <div class="section-head">
+                <span class="eyebrow-line">03 — Experience</span>
+                <h2 class="section-title">Internship <span class="grad">Experience</span></h2>
+                <p class="section-sub">Industry experience applying AI, ML and data science in real workflows.</p>
             </div>
             <div class="timeline">
-                <div class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-header"><h3>Data Science and Machine Learning Intern</h3><span class="timeline-company">Infotact Solutions</span></div><div class="timeline-meta"><span class="timeline-date">Jul 2025 – Oct 2025</span><span class="timeline-location">Remote</span></div><ul class="timeline-details"><li>Performed data preprocessing, exploratory data analysis, and feature engineering for machine learning workflows.</li><li>Applied data analysis techniques to identify patterns and support data-driven insights.</li><li>Assisted in model evaluation and improvement through structured experimentation.</li></ul></div></div>
-                <div class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-header"><h3>AI and Machine Learning Intern</h3><span class="timeline-company">Wisdom Sprout, Pune</span></div><div class="timeline-meta"><span class="timeline-date">Dec 2024 – Feb 2025</span><span class="timeline-location">Pune, Maharashtra</span></div><ul class="timeline-details"><li>Developed a CNN-based Brain Tumor Prediction model using MRI images, achieving <strong>94% accuracy</strong>.</li><li>Implemented data preprocessing, model training, validation, and evaluation workflows.</li><li>Applied cross-validation and optimization techniques to improve model performance.</li></ul></div></div>
-                <div class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-header"><h3>Artificial Intelligence Intern</h3><span class="timeline-company">CodSoft</span></div><div class="timeline-meta"><span class="timeline-date">Jun 2024 – Jul 2024</span><span class="timeline-location">Remote</span></div><ul class="timeline-details"><li>Developed four machine learning projects involving exploratory data analysis and predictive modeling.</li><li>Performed data cleaning, preprocessing, and anomaly handling to improve dataset quality.</li><li>Applied machine learning algorithms to solve practical data-driven problems.</li></ul></div></div>
+                <article class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-top">
+                            <div>
+                                <h3>Data Science and Machine Learning Intern</h3>
+                                <span class="company">Infotact Solutions</span>
+                            </div>
+                            <span class="date">Jul 2025 – Oct 2025</span>
+                        </div>
+                        <div class="meta"><span>📍 Remote</span><span>🏷 Data Science · ML</span></div>
+                        <ul>
+                            <li>Performed data preprocessing, exploratory data analysis and feature engineering for machine learning workflows.</li>
+                            <li>Applied data analysis techniques to identify patterns and support data-driven insights.</li>
+                            <li>Assisted in model evaluation and improvement through structured experimentation.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-dot featured"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-top">
+                            <div>
+                                <h3>AI and Machine Learning Intern</h3>
+                                <span class="company">Wisdom Sprout, Pune</span>
+                            </div>
+                            <span class="date">Dec 2024 – Feb 2025</span>
+                        </div>
+                        <div class="meta"><span>📍 Pune, Maharashtra</span><span>🏷 Deep Learning · CNN</span></div>
+                        <ul>
+                            <li>Developed a CNN-based Brain Tumor Prediction model using MRI images, achieving <strong>94% accuracy</strong>.</li>
+                            <li>Implemented data preprocessing, model training, validation and evaluation workflows.</li>
+                            <li>Applied cross-validation and optimization techniques to improve model performance.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-top">
+                            <div>
+                                <h3>Artificial Intelligence Intern</h3>
+                                <span class="company">CodSoft</span>
+                            </div>
+                            <span class="date">Jun 2024 – Jul 2024</span>
+                        </div>
+                        <div class="meta"><span>📍 Remote</span><span>🏷 Machine Learning</span></div>
+                        <ul>
+                            <li>Developed four machine learning projects involving exploratory data analysis and predictive modeling.</li>
+                            <li>Performed data cleaning, preprocessing and anomaly handling to improve dataset quality.</li>
+                            <li>Applied machine learning algorithms to solve practical data-driven problems.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <section id="projects" class="projects">
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Featured <span>Projects</span></h2>
-                <div class="section-divider"></div>
+            <div class="section-head">
+                <span class="eyebrow-line">04 — Projects</span>
+                <h2 class="section-title">Featured <span class="grad">Projects</span></h2>
+                <p class="section-sub">Academic and hands-on projects spanning deep learning, computer vision, backend and mobile.</p>
             </div>
             <div class="projects-grid">
-                <div class="project-card"><div class="project-image"><div class="project-badge">AI / ML</div><div class="placeholder-img">🧠</div></div><div class="project-info"><h3>Brain Tumor Prediction</h3><p>CNN-based brain tumor prediction model using MRI image data with image preprocessing, model training, and performance evaluation.</p><div class="project-tech"><span>Python</span><span>TensorFlow</span><span>Keras</span><span>CNN</span><span>NumPy</span><span>Pandas</span></div><div class="project-meta"><span class="meta-item">📊 94% Accuracy</span><span class="meta-item">🎓 Academic Project</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <span>→</span></a><a href="#" class="project-link">GitHub <span>→</span></a></div></div></div>
-                <div class="project-card"><div class="project-image"><div class="project-badge">Computer Vision</div><div class="placeholder-img">📷</div></div><div class="project-info"><h3>Face Detection Attendance System</h3><p>Face recognition-based attendance system for automated attendance tracking with real-time face detection and attendance logging.</p><div class="project-tech"><span>Python</span><span>OpenCV</span><span>Computer Vision</span></div><div class="project-meta"><span class="meta-item">⚡ Real-time</span><span class="meta-item">🎓 Academic Project</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <span>→</span></a><a href="#" class="project-link">GitHub <span>→</span></a></div></div></div>
-                <div class="project-card"><div class="project-image"><div class="project-badge">Full Stack</div><div class="placeholder-img">🏥</div></div><div class="project-info"><h3>Smart Hospital Management System</h3><p>Hospital management application supporting patient records, doctor management, prescriptions, and billing with backend services and database integration.</p><div class="project-tech"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>REST APIs</span></div><div class="project-meta"><span class="meta-item">🔐 Secure</span><span class="meta-item">🎓 Academic Project</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <span>→</span></a><a href="#" class="project-link">GitHub <span>→</span></a></div></div></div>
-                <div class="project-card"><div class="project-image"><div class="project-badge">Mobile App</div><div class="placeholder-img">🚌</div></div><div class="project-info"><h3>Travel Solution – Commute App</h3><p>Employee transportation application for employee grouping and vehicle allocation with trip management, GPS tracking, and OTP-based trip verification.</p><div class="project-tech"><span>Flutter</span><span>Dart</span><span>Python</span><span>SQLite</span><span>GPS</span><span>REST APIs</span></div><div class="project-meta"><span class="meta-item">📱 Mobile</span><span class="meta-item">🎓 Academic Project</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <span>→</span></a><a href="#" class="project-link">GitHub <span>→</span></a></div></div></div>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Deep Learning</span>
+                        <div class="project-icon">🧠</div>
+                        <h3>Brain Tumor Prediction using CNN</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>CNN-based brain tumor prediction model trained on MRI images with image preprocessing, augmentation, model training, validation and performance evaluation — reaching <strong>94% accuracy</strong>.</p>
+                        <div class="chips small"><span>Python</span><span>TensorFlow</span><span>Keras</span><span>CNN</span><span>NumPy</span><span>Pandas</span></div>
+                        <div class="project-foot">
+                            <span class="metric">📊 94% Accuracy</span>
+                            <span class="metric">🎓 Academic Project</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Computer Vision</span>
+                        <div class="project-icon">📷</div>
+                        <h3>Face Detection Attendance System</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Automated attendance system using face recognition for real-time detection and attendance logging, reducing manual tracking and paper work.</p>
+                        <div class="chips small"><span>Python</span><span>OpenCV</span><span>Computer Vision</span></div>
+                        <div class="project-foot">
+                            <span class="metric">⚡ Real-time Detection</span>
+                            <span class="metric">🎓 Academic Project</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Full Stack · Backend</span>
+                        <div class="project-icon">🏥</div>
+                        <h3>Smart Hospital Management System</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Hospital management platform supporting patient records, doctor management, prescriptions and billing with REST APIs, backend services and relational database integration.</p>
+                        <div class="chips small"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>REST APIs</span></div>
+                        <div class="project-foot">
+                            <span class="metric">🔐 Secure Data</span>
+                            <span class="metric">🎓 Academic Project</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Mobile · Flutter</span>
+                        <div class="project-icon">🚌</div>
+                        <h3>Travel Solution — Commute App</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Employee transportation application for grouping and vehicle allocation with trip management, live GPS tracking and OTP-based trip verification.</p>
+                        <div class="chips small"><span>Flutter</span><span>Dart</span><span>Python</span><span>SQLite</span><span>GPS</span><span>REST APIs</span></div>
+                        <div class="project-foot">
+                            <span class="metric">📱 Mobile App</span>
+                            <span class="metric">🎓 Academic Project</span>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </section>
 
-    <section id="education" class="education">
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="section education">
         <div class="container">
-            <div class="section-header"><h2 class="section-title">Education</h2><div class="section-divider"></div></div>
-            <div class="education-grid">
-                <div class="education-card"><div class="education-icon">🎓</div><h3>Bachelor of Engineering (BE)</h3><div class="education-field">Artificial Intelligence and Machine Learning</div><div class="education-school">Samarth College of Engineering and Management, Belhe, Pune</div><div class="education-duration">2022 – 2026</div><div class="education-grade">CGPA: 7.53 / 10</div></div>
-                <div class="education-card"><div class="education-icon">📚</div><h3>Higher Secondary Certificate (HSC)</h3><div class="education-field">G.R.P. Sabnis College, Narayangaon</div><div class="education-grade">Percentage: 63%</div><div class="education-duration">2021 – 2022</div></div>
-                <div class="education-card"><div class="education-icon">📖</div><h3>Secondary School Certificate (SSC)</h3><div class="education-field">Kamaljadevi Vidyalaya, Kalamb</div><div class="education-grade">Percentage: 84.20%</div><div class="education-duration">2019 – 2020</div></div>
+            <div class="section-head">
+                <span class="eyebrow-line">05 — Education</span>
+                <h2 class="section-title">Academic <span class="grad">Background</span></h2>
+                <p class="section-sub">My academic journey in Artificial Intelligence and Machine Learning.</p>
+            </div>
+            <div class="edu-grid">
+                <article class="edu-card primary">
+                    <span class="edu-badge">Bachelor's Degree</span>
+                    <div class="edu-icon">🎓</div>
+                    <h3>Bachelor of Engineering (BE)</h3>
+                    <p class="edu-field">Artificial Intelligence &amp; Machine Learning</p>
+                    <p class="edu-school">Samarth College of Engineering and Management, Belhe, Pune</p>
+                    <div class="edu-foot"><span>2022 – 2026</span><strong>CGPA 7.53 / 10</strong></div>
+                </article>
+                <article class="edu-card">
+                    <span class="edu-badge">Higher Secondary</span>
+                    <div class="edu-icon">📚</div>
+                    <h3>HSC — 12th Standard</h3>
+                    <p class="edu-field">Science</p>
+                    <p class="edu-school">G.R.P. Sabnis College, Narayangaon</p>
+                    <div class="edu-foot"><span>2021 – 2022</span><strong>63%</strong></div>
+                </article>
+                <article class="edu-card">
+                    <span class="edu-badge">Secondary School</span>
+                    <div class="edu-icon">📖</div>
+                    <h3>SSC — 10th Standard</h3>
+                    <p class="edu-field">General</p>
+                    <p class="edu-school">Kamaljadevi Vidyalaya, Kalamb</p>
+                    <div class="edu-foot"><span>2019 – 2020</span><strong>84.20%</strong></div>
+                </article>
             </div>
         </div>
     </section>
 
-    <section id="certifications" class="certifications">
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section certifications">
         <div class="container">
-            <div class="section-header"><h2 class="section-title">Certifications</h2><div class="section-divider"></div></div>
+            <div class="section-head">
+                <span class="eyebrow-line">06 — Certifications</span>
+                <h2 class="section-title">Courses &amp; <span class="grad">Certifications</span></h2>
+                <p class="section-sub">Additional learning that strengthens my AI, data and security fundamentals.</p>
+            </div>
             <div class="cert-grid">
-                <div class="cert-card"><div class="cert-icon">🏆</div><h3>TCS iON – AI and ML Professional Certificate</h3></div>
-                <div class="cert-card"><div class="cert-icon">🐍</div><h3>Python Core Data Science</h3></div>
-                <div class="cert-card"><div class="cert-icon">🔒</div><h3>Netleap – Cyber Security Program</h3></div>
-                <div class="cert-card"><div class="cert-icon">✅</div><h3>ISEA – Positive Digital Footprints</h3></div>
+                <div class="cert-card"><span class="cert-ico">🏆</span><div><h3>AI and ML Professional Certificate</h3><p>TCS iON</p></div></div>
+                <div class="cert-card"><span class="cert-ico">🐍</span><div><h3>Python Core Data Science</h3><p>Data Science Track</p></div></div>
+                <div class="cert-card"><span class="cert-ico">🔒</span><div><h3>Cyber Security Program</h3><p>Netleap</p></div></div>
+                <div class="cert-card"><span class="cert-ico">✅</span><div><h3>Positive Digital Footprints</h3><p>ISEA</p></div></div>
             </div>
         </div>
     </section>
 
-    <section id="resume" class="resume">
+    <!-- ===== RESUME ===== -->
+    <section id="resume" class="section resume">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Resume <span>& CV</span></h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="resume-content">
-                <div class="resume-info">
-                    <h3>Pratik Thorat</h3>
-                    <p class="resume-title">BE Graduate in Artificial Intelligence and Machine Learning</p>
-                    <p class="resume-desc">AI/ML enthusiast with hands-on experience in Machine Learning, Deep Learning, Data Science, and Generative AI through academic projects and industry internships.</p>
-                    <div class="resume-stats">
-                        <div class="stat"><div class="stat-value">2026</div><div class="stat-label">BE Graduate</div></div>
-                        <div class="stat"><div class="stat-value">3+</div><div class="stat-label">Internships</div></div>
-                        <div class="stat"><div class="stat-value">4+</div><div class="stat-label">Projects</div></div>
-                        <div class="stat"><div class="stat-value">94%</div><div class="stat-label">Top Model Accuracy</div></div>
-                    </div>
-                    <div class="resume-download">
-                        <a href="Pratik_Thorat_CV.pdf" class="btn btn-primary" download="Pratik_Thorat_CV.pdf">
-                            📄 Download CV (PDF)
-                        </a>
-                        <a href="#contact" class="btn btn-outline" style="margin-left: 12px;">Contact Me</a>
+            <div class="resume-box">
+                <div class="resume-text">
+                    <span class="eyebrow-line">07 — Resume</span>
+                    <h2 class="section-title">My <span class="grad">Resume / CV</span></h2>
+                    <p>Get the complete overview of my education, internships, projects, technical skills and certifications in a single PDF.</p>
+                    <div class="resume-actions">
+                        <a href="Pratik_Thorat_CV.pdf" class="btn btn-primary" download="Pratik_Thorat_CV.pdf">⬇ Download CV (PDF)</a>
+                        <a href="Pratik_Thorat_CV.pdf" class="btn btn-outline" target="_blank" rel="noopener">👁 View Online</a>
                     </div>
                 </div>
-                <div class="resume-preview">
-                    <div class="preview-card">
-                        <div class="preview-icon">📋</div>
-                        <h4>Full Resume</h4>
-                        <p>Download my complete CV with detailed experience, education, skills, and certifications.</p>
-                        <span class="preview-size">PDF • 106 KB</span>
+                <div class="resume-file">
+                    <div class="file-ico">📄</div>
+                    <div class="file-info">
+                        <strong>Pratik_Thorat_CV.pdf</strong>
+                        <span>PDF · 2 Pages · 106 KB</span>
                     </div>
+                    <a href="Pratik_Thorat_CV.pdf" class="btn btn-primary btn-sm" download="Pratik_Thorat_CV.pdf">Download</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="contact">
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
         <div class="container">
-            <div class="section-header"><h2 class="section-title">Get In <span>Touch</span></h2><div class="section-divider"></div></div>
-            <div class="contact-content">
+            <div class="section-head">
+                <span class="eyebrow-line">08 — Contact</span>
+                <h2 class="section-title">Get In <span class="grad">Touch</span></h2>
+                <p class="section-sub">Have an opportunity, project or question? I'd love to hear from you.</p>
+            </div>
+            <div class="contact-grid">
                 <div class="contact-info">
-                    <p class="contact-intro">I'm currently open to full-time opportunities and freelance collaborations. Let's build something amazing together.</p>
-                    <div class="contact-item"><span class="contact-label">Email</span><a href="mailto:pratikthorat4141@gmail.com" class="contact-value">pratikthorat4141@gmail.com</a></div>
-                    <div class="contact-item"><span class="contact-label">Phone</span><a href="tel:+918010155400" class="contact-value">+91 8010155400</a></div>
-                    <div class="contact-item"><span class="contact-label">Location</span><span class="contact-value">Pune, Maharashtra, India</span></div>
-                    <div class="social-links"><a href="https://www.linkedin.com/in/pratik-thorat4141" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/pratikthorat4141-byte" class="social-link" title="GitHub" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://leetcode.com/u/pratikthorat41/" class="social-link" title="LeetCode" target="_blank" rel="noopener noreferrer">LeetCode</a><a href="https://www.codechef.com/users/pratikthorat41" class="social-link" title="CodeChef" target="_blank" rel="noopener noreferrer">CodeChef</a><a href="https://codeforces.com/profile/pratikthorat41" class="social-link" title="Codeforces" target="_blank" rel="noopener noreferrer">Codeforces</a></div>
+                    <a href="mailto:pratikthorat4141@gmail.com" class="contact-card">
+                        <span class="ci-ico">📧</span>
+                        <div><small>Email</small><strong>pratikthorat4141@gmail.com</strong></div>
+                    </a>
+                    <a href="tel:+918010155400" class="contact-card">
+                        <span class="ci-ico">📞</span>
+                        <div><small>Phone</small><strong>+91 80101 55400</strong></div>
+                    </a>
+                    <div class="contact-card static">
+                        <span class="ci-ico">📍</span>
+                        <div><small>Location</small><strong>Pune, Maharashtra, India</strong></div>
+                    </div>
+                    <div class="socials">
+                        <span class="socials-label">Find me online</span>
+                        <div class="social-btns">
+                            <a href="https://www.linkedin.com/in/pratik-thorat4141" target="_blank" rel="noopener noreferrer" class="social-btn">in · LinkedIn</a>
+                            <a href="https://github.com/pratikthorat4141-byte" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+                            <a href="https://leetcode.com/u/pratikthorat41/" target="_blank" rel="noopener noreferrer" class="social-btn">LeetCode</a>
+                            <a href="https://www.codechef.com/users/pratikthorat41" target="_blank" rel="noopener noreferrer" class="social-btn">CodeChef</a>
+                            <a href="https://codeforces.com/profile/pratikthorat41" target="_blank" rel="noopener noreferrer" class="social-btn">Codeforces</a>
+                        </div>
+                    </div>
                 </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contact-form"><div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Your name" required></div><div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="your@email.com" required></div><div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="How can I help?" required></div><div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea></div><button type="submit" class="btn btn-primary btn-submit">Send Message</button></form>
-                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Rahul Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Job opportunity / Freelance project / ..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message ✉</button>
+                    <p class="form-note" id="form-note">This opens your email app with the message pre-filled.</p>
+                </form>
             </div>
         </div>
     </section>
 
-    <footer class="footer"><div class="container"><div class="footer-content"><div class="footer-logo">PT<span>Portfolio</span></div><p class="footer-text">Built with ❤️ by Pratik Thorat. BE Graduate & Aspiring AI/ML Developer.</p><div class="footer-copy">&copy; <span id="current-year"></span> Pratik Thorat. All rights reserved.</div></div></div></footer>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo"><span class="logo-mark">PT</span><span class="logo-text">Pratik Thorat</span></a>
+                <p>BE Graduate in Artificial Intelligence &amp; Machine Learning — building intelligent, data-driven solutions.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#resume">Resume</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <a href="mailto:pratikthorat4141@gmail.com">pratikthorat4141@gmail.com</a>
+                <a href="tel:+918010155400">+91 80101 55400</a>
+                <span>Pune, Maharashtra, India</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <span>© <span id="year"></span> Pratik Thorat. All rights reserved.</span>
+                <span>Designed &amp; built with ❤️</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
 
     <script src="script.js"></script>
 </body>
